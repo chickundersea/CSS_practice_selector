@@ -20,10 +20,29 @@ div:nth-child() {
     background-color: rosybrown;
 } */
 
-.box {
+/* .box {
     background-color: blueviolet;
 }
 
 .box :not(.point) {
      background-color: blueviolet
+} */
+#btn {
+    background-color: aqua;
+}
+
+#btn:hover {
+    background-color: blueviolet;
+}
+
+a:visited {
+    color: brown;
+}
+
+#tt {
+    border: 1cm solid black;
+}
+
+#tt:focus {
+    color: aqua;
 }
