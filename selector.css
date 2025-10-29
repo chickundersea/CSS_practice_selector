@@ -1,0 +1,29 @@
+/* .items + .items {
+    color: aquamarine;
+}
+
+
+h1 ~ p {
+    background-color: blueviolet;
+}
+
+input[type="time"] {
+    background-color: #fa0;
+} */
+
+/* 
+.box p:first-child {
+   background-color: #fa0;
+} */
+/* 
+div:nth-child() {
+    background-color: rosybrown;
+} */
+
+.box {
+    background-color: blueviolet;
+}
+
+.box :not(.point) {
+     background-color: blueviolet
+}
